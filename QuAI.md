@@ -6,6 +6,6 @@ Welcome to the quai wiki!
 
 * [在 NAS - Ubuntu 16.04 上使用 TensorFlow 做即時影像偵測及分類](http://rickey-nctu.blogspot.tw/2017/12/nas-ubuntu-1604-tensorflow.html)
 
-[Running TensorFlow(YOLO) to detect object with GPU on QNAP NAS](http://www.alicedigitalsign.site/running-tensorflowyolo-to-detect-object-with-gpu-on-qnap-nas/)
+* [Running TensorFlow(YOLO) to detect object with GPU on QNAP NAS](http://www.alicedigitalsign.site/running-tensorflowyolo-to-detect-object-with-gpu-on-qnap-nas/)
 
 ## Reference
