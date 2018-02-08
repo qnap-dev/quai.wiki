@@ -8,4 +8,3 @@ Welcome to the quai wiki!
 
 * [Running TensorFlow(YOLO) to detect object with GPU on QNAP NAS](http://www.alicedigitalsign.site/running-tensorflowyolo-to-detect-object-with-gpu-on-qnap-nas/)
 
-## Reference
